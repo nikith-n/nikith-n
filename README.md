@@ -68,26 +68,6 @@ Deep learning-based NLP model for classifying emotions from Kannada text using t
 
 ---
 
-# 📈 GitHub Statistics
-
-<p align="center">
-<img height="170" src="https://github-readme-stats.vercel.app/api?username=nikith-n&show_icons=true&theme=tokyonight"/>
-<img height="170" src="https://github-readme-stats.vercel.app/api/top-langs/?username=nikith-n&layout=compact&theme=tokyonight"/>
-</p>
-
-<p align="center">
-<img src="https://github-readme-streak-stats.herokuapp.com/?user=nikith-n&theme=tokyonight"/>
-</p>
-
----
-
-# 🏆 GitHub Trophies
-
-<p align="center">
-<img src="https://github-profile-trophy.vercel.app/?username=nikith-n&theme=tokyonight&margin-w=15&margin-h=15"/>
-</p>
-
----
 
 # 🌟 Fun Facts
 
